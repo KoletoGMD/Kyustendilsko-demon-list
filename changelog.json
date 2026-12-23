@@ -1,5 +1,10 @@
 [
  {
+  "t": "2026-12-23T14:22:02.997Z",
+  "k": "remove",
+  "x": "Reanimate was removed (was #18)"
+ },
+ {
   "t": "2026-12-23T14:21:51.406Z",
   "k": "remove",
   "x": "Heartbeat was removed (was #17)"
