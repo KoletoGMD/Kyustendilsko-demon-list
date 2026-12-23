@@ -1,5 +1,10 @@
 [
  {
+  "t": "2026-12-23T14:27:09.368Z",
+  "k": "move",
+  "x": "Bxy moved from #28 to #15"
+ },
+ {
   "t": "2026-12-23T14:26:34.653Z",
   "k": "remove",
   "x": "EmilGD was removed from Acu"
